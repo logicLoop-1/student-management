@@ -1,0 +1,1 @@
+(echo venv/& echo __pycache__/& echo *.db) > .gitignore
